@@ -22,19 +22,13 @@ Real-time Streaming: Users can see the haptic mappings on bHaptics Player (PC ve
 
  
 
-### 2. Bluetooth Permission & Location Data  
+### 2. Bluetooth Permission
 
 bHaptics devices use Bluetooth LE as a communication method. To pair Oculus Quest with bHaptics devices via bHaptics Player app, users need the following permission to use Bluetooth as below; 
 
  
 
-- Bluetooth: It is necessary to perform Bluetooth communication such as device connection request, acceptance and data transmission. 
-
- 
-
-- Access_Fine_Location: It is necessary for users to give permission for “Access_Fine_Location” for bHaptics devices to use Bluetooth scan. bHaptics Player Application does not collect user location information.  
-
- 
+- Bluetooth: It is necessary to perform Bluetooth communication such as device connection request, acceptance and data transmission.  
 
 - Bluetooth_Admin: Required permission to initiate device search or to operate Bluetooth settings 
 
