@@ -1,6 +1,6 @@
 # bHaptics Player Privacy Policy
 
-Effective Date: May 8, 2025  
+Effective Date: May 12, 2021  
 Last Updated: May 8, 2025
 
 This Privacy Policy describes how bHaptics Inc. ("we", "our", or "us") collects, uses, and protects user information in connection with the bHaptics Player application for Meta Quest and other supported platforms.
@@ -15,10 +15,10 @@ To provide platform features and enhance the user experience, our application ma
   Used to display your profile picture in the navigation bar within the app.
 
 - **Meta Avatar**  
-  Used to place your personalized avatar in demo content within the app for immersive experience.
+  Used to feature your avatar in demo scenes for enhanced personalization.
 
 - **Meta User ID**  
-  Required to retrieve avatar and related data via Meta platform services.
+  Required to retrieve your avatar data from Meta services.
 
 We do **not collect any sensitive personal information** such as your name, email, address, or payment details. All collected data is used solely to enhance functionality and user experience within the app.
 
