@@ -1,5 +1,3 @@
-# bHaptics Player Privacy Policy
-
 Effective Date: May 12, 2021  
 Last Updated: May 8, 2025
 
