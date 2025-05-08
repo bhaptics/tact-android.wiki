@@ -1,43 +1,72 @@
-# Privacy Policy 
+# bHaptics Player Privacy Policy
 
-## bHaptics Player App for Oculus Quest 
+Effective Date: May 8, 2025  
+Last Updated: May 8, 2025
 
- 
+This Privacy Policy describes how bHaptics Inc. ("we", "our", or "us") collects, uses, and protects user information in connection with the bHaptics Player application for Meta Quest and other supported platforms.
 
-This privacy policy(the “Policy”) explains how bHaptics Inc.(“We/Our/Us”) collect, use, disclose, transfer and store your personal data as a user of bHaptics Player App for Oculus Quest(“App” 
+---
 
-We know how important your personal information is and we promise you to be clear about treatment of the information as much as we can. Please visit our website and check for any updates to the Privacy Policy regularly. If there is any update of Privacy Policy we will inform you by posting notice about it in our website. By using the bHaptics Player App for Oculus Quest, you consent to the terms and conditions of our Privacy Policy.  
+## 1. Data We Collect
 
-Please read carefully this privacy policy before using the bHaptics Player App for Oculus Quest and do not use the App if you disagree with any part of the policy.  
+To provide platform features and enhance the user experience, our application may collect the following information from your Meta account:
 
- 
+- **Meta Profile Image**  
+  Used to display your profile picture in the navigation bar within the app.
 
-### 1. Service Overview 
+- **Meta Avatar**  
+  Used to place your personalized avatar in demo content within the app for immersive experience.
 
-bHaptics Player App is a device manager which allows users to connect bhaptics devices with Oculus Quest to play natively supported games. Main functions of this application are as follows; 
+- **Meta User ID**  
+  Required to retrieve avatar and related data via Meta platform services.
 
-Pair / Unpair: Users can Pair and unpair bHaptics' haptic devices. Once the haptic devices are paired with the app, it does not require any other pairing processes for Quest game which used the bHaptics SDK to provide haptic feedback. 
+We do **not collect any sensitive personal information** such as your name, email, address, or payment details. All collected data is used solely to enhance functionality and user experience within the app.
 
-Real-time Streaming: Users can see the haptic mappings on bHaptics Player (PC version) realtime using this application.  
+---
 
- 
+## 2. How We Use Your Data
 
-### 2. Bluetooth Permission
+The collected data is used for the following purposes:
 
-bHaptics devices use Bluetooth LE as a communication method. To pair Oculus Quest with bHaptics devices via bHaptics Player app, users need the following permission to use Bluetooth as below; 
+- Personalizing in-app visuals and experience.
+- Enhancing demo content with user-specific visuals (avatar).
+- Authenticating and retrieving resources through platform APIs.
 
- 
+Your data is **not sold**, **not shared** with third parties, and is used only within the scope of the app’s operation. No persistent identifiers are stored on our servers.
 
-- Bluetooth: It is necessary to perform Bluetooth communication such as device connection request, acceptance and data transmission.  
+---
 
-- Bluetooth_Admin: Required permission to initiate device search or to operate Bluetooth settings 
+## 3. Data Storage and Retention
 
- 
+All user data is either processed locally on your device or accessed through Meta platform services via secure methods. We do not store personal data on external servers beyond what is necessary for the app’s operation.
 
-### 3. Privacy  
+---
 
-bHaptics Player App does not request login information nor any type of personally identifiable information from the user. The application can collect the log information (Use time, Use content, etc) in a form that is not personally identifiable. The collected information will only be used for the purposes of providing better service. bHaptics will notify users and give a reasonable time period to object if it changes the privacy policy, in its sole discretion, to use or disclosure personal information and the change is significant compare to the policy at the time the data was collected. Users will be deemed to acknowledge and agreed to such changes if users do not object to the changes or access/use bHaptics service in any way after receipt of such notice. If users object the changes, bHaptics has right to restrict or terminate users right to use the service. 
+## 4. Data Deletion and User Rights
 
- 
+You have the right to request deletion of any personal data collected by the bHaptics Player application.
 
- 
+If you wish to request deletion of your data, please contact us at:  
+📧 **support@bhaptics.com**
+
+Your request will be processed and completed within **30 days** in accordance with applicable regulations.
+
+---
+
+## 5. Contact Information
+
+If you have any questions or concerns about this Privacy Policy or how your data is handled, please contact us:
+
+**bHaptics Inc.**  
+📧 support@bhaptics.com  
+🌐 [https://www.bhaptics.com](https://www.bhaptics.com)
+
+---
+
+## 6. Updates to This Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with a revised “Last Updated” date. Please review the policy periodically for updates.
+
+---
+
+Thank you for using bHaptics Player.
