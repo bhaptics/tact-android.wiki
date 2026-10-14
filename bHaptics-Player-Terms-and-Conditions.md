@@ -1,5 +1,3 @@
-# Terms and Conditions
-
 Welcome to www.bhaptics.com. bHaptics Inc. and our associates provide our products/services to you based on the following Terms and Conditions. The Terms and Conditions set forth below (the "terms") govern you while on this site or using our products/services and it is a legally binding contract between you and us. If you create an account, access, or use our products/services, we will assume you agree to be bounded by these terms. Therefore, before creating an account or using our website/products/services, please read these terms carefully and do not create an account, access, or use our products/services if you disagree with any part of the terms.
 
 Any part of these terms can be updated, changed, or replaced without any notice, so please visit this page periodically and check changes.
